@@ -1,11 +1,12 @@
 ```
-   _._
- o|- -|o This file is licensed under CC BY-NC-SA 4.0 international license.
-  ( l )  To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
-    =    Author: jean-marc "jihem" quere 2026
+   _._   
+ o|- -|o This project is licensed under CC BY-NC-SA 4.0 international license.
+  ( l )  http://sonaliwan.fr - SIRET 13033319800013
+    =    Author: jean-marc "jihem" quere 2026          
 ```
+> L'usage commercial n'est pas couvert par cette licence, contactez **metalab (at) sonaliwan.fr**.
 
-[![kaleido](kaleido.png)](https://lipunila.sonaliwan.fr)
+[![kaleido](ressources/kaleido.png)](https://lipunila.sonaliwan.fr)
 # ◆ Kaléido
 
 Atelier de conception de contenus visuels et documentaires, écrit en **Lexis+** : documents, illustrations SVG, présentations et storyboards assemblés à partir de **composants réutilisables**, avec traçabilité complète des dépendances.
@@ -40,10 +41,6 @@ Au premier lancement, un projet de démonstration est créé dans `~/Kaleido/Dem
 
 ## IMPORTANT
 Le langage de programmation utilisé pour réaliser cette application est **Lexis+** (disponible pour Linux, macOS et Windows). Vous devez installer l'environnement de développement intégré (EDI / IDE) **[wdlexis+](https://github.com/lipunila-sonaliwan-fr/nim.wdlexis)** disponible sur GitHub pour pouvoir (re)compiler. Le dépôt de **wdlexis** comporte des versions prête à installer dans la section **[Releases](https://github.com/lipunila-sonaliwan-fr/nim.wdlexis/releases)**. La version minimale requise est **v1.9.4 wdlexis+ (complet)**.
-
-## Licence
-
-CC BY-NC-SA 4.0 - jean-marc "jihem" quere 2026
 
 ### Encore une chose !
 Un p'tit geste qui peut - grandement - nous aider... \[La caféïne c'est important pour une équipe de neuro-atypiques : TSA, TDAH, TAG, HPI et/ou THPI (membres de **mensa.fr** et de **triplenine.org**).\]
